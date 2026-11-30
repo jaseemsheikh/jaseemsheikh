@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Sheikh%20Jaseem%20Uddin&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BS%20Software%20Engineering%20%7C%20Full-Stack%20Web%20Developer&descAlignY=58&descAlign=50" />
 
 <h1 align="center">Hi 👋, I'm Sheikh Jaseem Uddin</h1>
-<h3 align="center">✨ BS Software Engineering Student | Full-Stack Web Developer | MERN Stack ✨</h3>
+<h3 align="center">✨BS Software Engineering Student @ Nazeer Hussain University | Full-Stack Web Developer | MERN Stack Enthusiast | Passionate about building modern, user-friendly web experiences.✨</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FF6B6B&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;I+Love+Web+Development;HTML+%7C+CSS+%7C+JavaScript+%7C+React.js;Building+Ideas+Into+Web+Experiences" />
