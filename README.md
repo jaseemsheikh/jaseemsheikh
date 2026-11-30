@@ -62,8 +62,8 @@
 #### 🧰 Tools & Other Skills
 <p>
   <img src="https://skillicons.dev/icons?i=git,github" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" width="48" height="48" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Microsoft_Office_logo_%282013%E2%80%932019%29.svg" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" width="48" height="48" />
 </p>
 
 <p>
@@ -84,14 +84,6 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=jaseemsheikh&theme=radical&hide_border=true&background=0D1117&ring=FF6B6B&fire=FFD93D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF6B6B&sideLabels=FFD93D&dates=FFFFFF" width="70%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jaseemsheikh&theme=onedark&no-frame=true&row=2&column=4" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jaseemsheikh&theme=react-dark&bg_color=0D1117&color=FF6B6B&line=FFD93D&point=FFFFFF&hide_border=true" />
 </p>
 
 ---
