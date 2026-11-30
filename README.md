@@ -34,7 +34,7 @@
 
 ### 🛠️ My Skills
 
-#### 🎨 Frontend - 3D Style
+#### 🎨 Frontend - languages
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,react" />
 </p>
@@ -45,7 +45,7 @@
 ![React](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-#### ⚙️ Backend
+#### ⚙️ Backend languages
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
 </p>
@@ -65,7 +65,7 @@
 
 ---
 
-### 📊 GitHub Stats - Colorful
+### 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=jaseemsheikh&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B6B&icon_color=FFD93D&text_color=FFFFFF" width="48%" />
