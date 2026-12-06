@@ -1,100 +1,192 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Sheikh%20Jaseem%20Uddin&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BS%20Software%20Engineering%20%7C%20Full-Stack%20Web%20Developer&descAlignY=58&descAlign=50" />
+```html
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Sheikh Jaseem Uddin</h1>
-<h3 align="center">✨BS Software Engineering Student @ Nazeer Hussain University | Full-Stack Web Developer | MERN Stack Enthusiast | Passionate about building modern, user-friendly web experiences.✨</h3>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:020617,50:0B3B8C,100:06B6D4&text=Sheikh%20Jaseem%20Uddin&fontColor=FFFFFF&fontSize=48&fontAlignY=45&animation=twinkling&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEERING%20STUDENT&descSize=15&descAlignY=65" width="100%"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FF6B6B&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;I+Love+Web+Development;HTML+%7C+CSS+%7C+JavaScript+%7C+React.js;Building+Ideas+Into+Web+Experiences" />
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00CFFF&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer;Full+Stack+Web+Developer;React+Native+Developer;Turning+Ideas+Into+Digital+Experiences" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-</p>
+<br/>
+
+<a href="https://github.com/jaseemsheikh">
+<img src="https://komarev.com/ghpvc/?username=jaseemsheikh&label=PROFILE+VIEWS&color=0077FF&style=for-the-badge"/>
+</a>
+
+</div>
 
 ---
 
-### 👨‍💻 About Me
+<h2 align="center">⚡ ABOUT ME</h2>
 
-> 🎓 I'm a **BS Software Engineering** student at **Nazeer Hussain University**
-> 
-> 💻 I have a strong interest in **Web Development**
-> 
-> 🌱 Currently Learning: **React.js, Node.js & MongoDB**
-> 
-> 💬 Ask me about: **HTML, CSS, JavaScript, React.js, Node.js**
-> 
-> 📫 Reach me: **jaseemsheikh129@gmail.com**
+<table>
+<tr>
+<td width="60%">
 
----
+### 👨‍💻 Hello, I'm Jaseem!
 
-### 🛠️ My Skills
+I'm a **BS Software Engineering Student** at **Nazeer Hussain University** and a passionate Full Stack Web Developer.
 
-#### 🎨 Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" />
-</p>
+I enjoy building modern, responsive and user-friendly web applications with clean code and practical functionality.
 
-<p>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-</p>
+- 🎓 BS Software Engineering Student
+- 💻 MERN Stack Full Stack Developer
+- 📱 React Native Mobile App Developer
+- 🚀 Interested in modern web technologies
+- 🌱 Always learning and improving my skills
+- 📩 Email: **jaseemsheikh129@gmail.com**
 
-#### ⚙️ Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-</p>
+</td>
+<td width="40%" align="center">
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-</p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,express,js,git&theme=dark" width="90%"/>
 
-#### 🧰 Tools & Other Skills
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Microsoft_Office_logo_%282013%E2%80%932019%29.svg" width="48" height="48" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" width="48" height="48" />
-</p>
+<br/><br/>
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/MS_Office-D83B01?style=flat-square&logo=microsoft-office&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat-square&logo=adobe-photoshop&logoColor=white" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=jaseemsheikh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00CFFF&icon_color=00CFFF" width="100%"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 📊 GitHub Stats
+<h2 align="center">🛠️ TECHNOLOGY ARSENAL</h2>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jaseemsheikh&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B6B&icon_color=FFD93D&text_color=FFFFFF" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaseemsheikh&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B6B&text_color=FFFFFF" width="48%" />
-</p>
+<h3 align="center">🌐 MERN STACK DEVELOPMENT</h3>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jaseemsheikh&theme=radical&hide_border=true&background=0D1117&ring=FF6B6B&fire=FFD93D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF6B6B&sideLabels=FFD93D&dates=FFFFFF" width="70%" />
-</p>
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://skillicons.dev/icons?i=mongodb" width="55"/>
+<br/><b>MongoDB</b>
+<br/><sub>Database</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://skillicons.dev/icons?i=express" width="55"/>
+<br/><b>Express.js</b>
+<br/><sub>Backend Framework</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://skillicons.dev/icons?i=react" width="55"/>
+<br/><b>React.js</b>
+<br/><sub>Frontend</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://skillicons.dev/icons?i=nodejs" width="55"/>
+<br/><b>Node.js</b>
+<br/><sub>Backend Runtime</sub>
+</td>
+</tr>
+</table>
+
+### 📱 MOBILE APP DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=react" width="55"/>
+<br/>
+**React Native**
+
+### 🎨 FRONTEND TECHNOLOGIES
+
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+
+### ⚙️ DATABASE & PROGRAMMING
+
+<img src="https://skillicons.dev/icons?i=sqlite,cpp" />
+
+### 🔧 TOOLS & VERSION CONTROL
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,photoshop" />
+
+</div>
 
 ---
 
-### 🤝 Connect With Me
+<h2 align="center">🚀 WHAT I DO</h2>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sheikh-jaseem-32848a330"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:jaseemsheikh129@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.instagram.com/sjaseem_12"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.facebook.com/share/1C9yW9s8P8/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-</p>
+<table>
+<tr>
+<td width="33%" align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
+### 🌐 Web Development
+
+Build responsive and modern websites with user-friendly interfaces.
+
+</td>
+<td width="33%" align="center">
+
+### ⚙️ Backend Development
+
+Develop APIs, server-side applications and database solutions.
+
+</td>
+<td width="33%" align="center">
+
+### 📱 Mobile Development
+
+Create cross-platform mobile applications using React Native.
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jaseemsheikh&show_icons=true&hide_border=true&bg_color=020617&title_color=00CFFF&icon_color=00CFFF&text_color=FFFFFF&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaseemsheikh&layout=compact&hide_border=true&bg_color=020617&title_color=00CFFF&text_color=FFFFFF" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=jaseemsheikh&theme=tokyonight&hide_border=true&background=020617&ring=00CFFF&fire=00CFFF&currStreakLabel=00CFFF" />
+
+</div>
+
+---
+
+<h2 align="center">🌌 3D CONTRIBUTION GRAPH</h2>
+
+<div align="center">
+
+<img src="https://github.com/jaseemsheikh/jaseemsheikh/blob/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+
+</div>
+
+---
+
+<h2 align="center">🤝 CONNECT WITH ME</h2>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sheikh-jaseem-32848a330">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:jaseemsheikh129@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/sjaseem_12">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://www.facebook.com/share/1C9yW9s8P8/">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 💡 "Code. Create. Innovate. Repeat."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B3B8C,100:06B6D4&height=120&section=footer" width="100%"/>
+
+</div>
+```
