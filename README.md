@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:020617,50:0B3B8C,100:06B6D4&text=Sheikh%20Jaseem%20Uddin&fontColor=FFFFFF&fontSize=48&fontAlignY=45&animation=twinkling&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEERING%20STUDENT&descSize=15&descAlignY=65" width="100%"/>
