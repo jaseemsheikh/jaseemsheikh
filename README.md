@@ -103,7 +103,6 @@
 <h1>🌍 LANGUAGES 🌍</h1>
 <p>🇵🇰 <b>Urdu</b> - Native</p>
 <p>🇬🇧 <b>English</b> - Professional</p>
-<p>🇵🇰 <b>Sindhi</b> - Native</p>
 </div>
 
 <br/>
